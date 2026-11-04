@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+</head>
+<body>
+
+<h1>Student Dashboard</h1>
+
+
+<h2>Available Exams</h2>
+
+<ul>
+
+{% for exam in exams %}
+
+<li>
+    {{ exam[1] }} - {{ exam[2] }} Minutes
+
+    <a href="/start_exam/{{ exam[0] }}">
+        <button>Start Exam</button>
+    </a>
+</li>
+
+<br>
+
+{% endfor %}
+
+</ul>
+
+</body>
+</html>

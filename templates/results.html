@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+
+<h1>Exam Results</h1>
+
+<table border="1">
+
+<tr>
+    <th>Result ID</th>
+    <th>Exam Name</th>
+    <th>Score</th>
+</tr>
+
+{% for result in results %}
+
+<tr>
+    <td>{{ result[0] }}</td>
+    <td>{{ result[1] }}</td>
+    <td>{{ result[2] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
